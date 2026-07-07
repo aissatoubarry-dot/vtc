@@ -1,0 +1,6 @@
+<?php
+
+
+$validerTransaction = function () {
+
+};
